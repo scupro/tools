@@ -21,7 +21,7 @@
     "clsx": "^2.1.1",
     "js-sha3": "^0.16.0",
     "jszip": "^3.10.2",
-    "lucide-react": "^1.77.0",
+    "lucide-react": "^1.82.0",
     "onnxruntime-web": "^1.31.1",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^6.5.438",
@@ -31,17 +31,17 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.2.18",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.7",
     "@vitejs/plugin-react": "^6.3.0",
-    "oxlint": "^1.94.0",
+    "oxlint": "^1.95.0",
     "postcss": "^8.5.33",
     "tailwindcss": "^4.3.3",
     "typescript": "~7.0.2",
-    "vite": "^8.3.8",
+    "vite": "^8.4.0",
     "vite-plugin-pwa": "^2.0.0",
     "workbox-window": "^7.4.1",
-    "wrangler": "^4.165.0"
+    "wrangler": "^4.168.0"
   }
 }
